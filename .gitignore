@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+*.mp3
+*.wav
+*.opus
+*.zip
+.ipynb_checkpoints/
+.env
